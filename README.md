@@ -1,4 +1,3 @@
-
 # SDN DDoS Attack Detection and Mitigation Simulation
 
 ## 1. Project Overview
